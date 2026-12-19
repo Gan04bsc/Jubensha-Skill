@@ -1,35 +1,35 @@
 # Jubensha-Skill
 
-NLP Course Group Project: A plain-text, model-agnostic LLM Skill (`jubensha-generator`) for generating 4–6 player Jubensha-style mystery games (plus 1 independent non-player DM).
+NLP 课程小组作业仓库：面向约 70B 参数及以下通用大模型的纯文本剧本杀生成 Skill（`jubensha-generator`），支持生成 4–6 名玩家 + 1 名独立非玩家 DM 的完整游戏包。
 
-- **Selected Theme Set**: `15 — Duty Rota / Unknown Number / One Person Too Many`
-- **Game Concept (Q3)**: *The Seventh Shift* (`pseudo_supernatural`, 5 players, blizzard-isolated mountain sanatorium)
+- **选定主题集**：`15 — Duty Rota / Unknown Number / One Person Too Many`
+- **游戏概念（Q3）**：*The Seventh Shift*（5 人，暴雪封山孤立疗养院夜班层，`pseudo_supernatural`）
 
 ---
 
-## 1. Deliverables vs. Internal Files
+## 1. 交付文件与内部文件区分
 
-### Final Deliverables (`submission/`)
+### 最终需要提交的文件（统一位于 `submission/`）
 
-| Item | Path | Notes |
+| 交付项 | 路径 | 说明 |
 | :--- | :--- | :--- |
-| **Submission 1: Group Report** | [`submission/Submission_1_Group_Report.md`](submission/Submission_1_Group_Report.md) | English report (`Q1`–`Q7`, 3,878 words). Add group member names/IDs on cover and export to PDF/DOCX if required. |
-| **Submission 2: Skill Directory** | [`submission/Submission_2_Skill/jubensha-skill/`](submission/Submission_2_Skill/jubensha-skill/) | Identical mirror of root [`jubensha-skill/`](jubensha-skill/). Contains only the 5 permitted Markdown files (`SKILL.md`, `references/`, `assets/`). |
-| **Submission 3: Final Input & Game** | [`submission/Submission_3_Final_Input_and_Game/final-input.md`](submission/Submission_3_Final_Input_and_Game/final-input.md)<br>[`submission/Submission_3_Final_Input_and_Game/final-generated-game.md`](submission/Submission_3_Final_Input_and_Game/final-generated-game.md) | Complete 8-field input + verbatim output (*The Seventh Patient*, 8,452 words, `qwen4-35b-a3b`, 27.5/30). Do not manually edit game prose. |
+| **交付物 1：小组报告** | [`submission/Submission_1_Group_Report.md`](submission/Submission_1_Group_Report.md) | 英文报告（严格使用 `Q1`–`Q7` 编号，3,878 词）。提交前仅需补加组员姓名/学号封面并按需导出 PDF 或 Word。 |
+| **交付物 2：Skill 目录** | [`submission/Submission_2_Skill/jubensha-skill/`](submission/Submission_2_Skill/jubensha-skill/) | 与根目录 [`jubensha-skill/`](jubensha-skill/) 完全一致，仅含 5 个合规纯 Markdown 文件（`SKILL.md`、`references/`、`assets/`）。 |
+| **交付物 3：最终输入与生成游戏** | [`submission/Submission_3_Final_Input_and_Game/final-input.md`](submission/Submission_3_Final_Input_and_Game/final-input.md)<br>[`submission/Submission_3_Final_Input_and_Game/final-generated-game.md`](submission/Submission_3_Final_Input_and_Game/final-generated-game.md) | 完整 8 字段英文输入 + 最终版 Skill 在 `qwen4-35b-a3b` 上原样生成的游戏（*The Seventh Patient*，8,452 词，27.5/30）。**严禁手工修改正文内容**。 |
 
-### Internal Repository Files (Do Not Submit)
+### 仅限组内参考的文件（不要随作业提交）
 
-| Path | Purpose |
+| 路径 | 用途 |
 | :--- | :--- |
-| `README.md`, `.gitignore` | Repository guide and Git ignore rules. Do not include in Submission 2. |
-| `project-notes/` | Development plan, `v1`–`v4` evaluation reports, and 20 raw test outputs in `project-notes/test-runs/`. |
+| `README.md`、`.gitignore` | 仓库说明与 Git 忽略规则。不要放入交付物 2 的 Skill 压缩包。 |
+| `project-notes/` | 选题计划、`v1`–`v4` 迭代评测报告及 `project-notes/test-runs/` 下全部 20 份原始生成日志。 |
 
-### Repository Layout
+### 目录结构
 
 ```text
 Jubensha-Skill/
 ├── README.md
-├── jubensha-skill/                           # Pure Markdown Skill source (5 files only)
+├── jubensha-skill/                           # 纯文本 Skill 源目录（仅 5 个文件）
 │   ├── SKILL.md
 │   ├── references/
 │   │   ├── game-design-guidelines.md
@@ -37,55 +37,55 @@ Jubensha-Skill/
 │   └── assets/
 │       ├── canon-blueprint-template.md
 │       └── game-output-template.md
-├── submission/                               # Ready-to-submit deliverables
+├── submission/                               # 最终提交专用目录
 │   ├── Submission_1_Group_Report.md
 │   ├── Submission_2_Skill/jubensha-skill/
 │   └── Submission_3_Final_Input_and_Game/
 │       ├── final-input.md
 │       └── final-generated-game.md
-└── project-notes/                            # Internal evaluation archive (v1–v4)
+└── project-notes/                            # 内部开发与评测归档（不提交）
 ```
 
 ---
 
-## 2. How to Run the Skill
+## 2. 如何使用 Skill 生成游戏
 
-The Skill requires no scripts, tools, plugins, or vendor-specific features, and targets general-purpose instruction-following LLMs of roughly **70B parameters or fewer**.
+本 Skill 不依赖任何脚本、工具、插件或厂商特性，可直接运行在任意约 70B 参数及以下的通用指令遵循大模型上。
 
-### Input Contract (8 Fields)
+### 输入契约（8 个字段）
 
-| Field | Status | Accepted Values | Default / On Missing |
+| 字段 | 要求 | 可接受取值 | 缺失时行为 |
 | :--- | :--- | :--- | :--- |
-| `theme_items` | Required | Exactly 3 non-empty items | Refuses generation |
-| `number_of_players` | Required | `4`, `5`, or `6` (excludes DM) | Refuses generation |
-| `setting` | Required | Free text | Refuses generation |
-| `tone` | Required | Free text | Refuses generation |
-| `difficulty` | Optional | `easy` / `medium` / `hard` | `medium` |
-| `supernatural_mode` | Optional | `realistic` / `pseudo_supernatural` / `supernatural` | `pseudo_supernatural` |
-| `expected_playing_time` | Optional | `60-90 min` / `90-120 min` / `120-180 min` | `90-120 min` |
-| `special_requirements` | Optional | Free text | `none` |
+| `theme_items` | 必填 | 恰好 3 个非空主题词 | 拒绝生成并提示补齐 |
+| `number_of_players` | 必填 | `4`、`5` 或 `6`（不含独立 DM） | 拒绝生成 |
+| `setting` | 必填 | 自由文本（场景与环境约束） | 拒绝生成 |
+| `tone` | 必填 | 自由文本（整体基调与风格） | 拒绝生成 |
+| `difficulty` | 选填 | `easy` / `medium` / `hard` | 默认 `medium` |
+| `supernatural_mode` | 选填 | `realistic` / `pseudo_supernatural` / `supernatural` | 默认 `pseudo_supernatural` |
+| `expected_playing_time` | 选填 | `60-90 min` / `90-120 min` / `120-180 min` | 默认 `90-120 min` |
+| `special_requirements` | 选填 | 自由文本（自定义约束） | 默认 `none` |
 
-### Execution Steps
+### 运行步骤
 
-1. **Load Skill Context (System Prompt)**: Concatenate all 5 files from `jubensha-skill/` in order:
+1. **载入 Skill（作为 System Prompt）**：将 `jubensha-skill/` 下全部 5 个 Markdown 文件按以下顺序拼接放入系统提示词：
    1. `SKILL.md`
    2. `references/game-design-guidelines.md`
    3. `references/consistency-checklist.md`
    4. `assets/canon-blueprint-template.md`
    5. `assets/game-output-template.md`
-   Add a brief directive to execute all 7 stages and output Parts 1–7 in a single uninterrupted response.
-2. **Send User Input**: Paste any valid 8-field input into the user message (see test cases below).
-3. **Recommended Inference Parameters**:
-   - `max_tokens`: `>= 16000` (complete output typically uses 10,000–15,000 tokens)
-   - `temperature`: `0.6–0.7`
-   - `stream`: `true` (recommended for API runs to prevent 120s gateway timeouts)
-   - Standard non-thinking mode (e.g., `enable_thinking: false` on Qwen; `thinking: {"type": "disabled"}` on DeepSeek)
-   - Pass API keys via environment variables only; never commit keys to this repository.
+   并附一句指令：要求模型按模板顺序在单轮回复中完整执行全部 7 个阶段并输出 Part 1–7，中途不停顿。
+2. **发送用户输入**：在 User Message 中粘贴符合 8 字段契约的输入（下方提供 4 组标准用例）。
+3. **推荐推理参数**：
+   - `max_tokens`：`>= 16000`（完整输出通常消耗 10,000–15,000 tokens）
+   - `temperature`：`0.6–0.7`
+   - `stream`：`true`（通过 API 调用时开启流式，防止 120 秒网关超时）
+   - 使用常规非思考模式（如 Qwen 设 `enable_thinking: false`，DeepSeek 设 `thinking: {"type": "disabled"}`）
+   - API Key 仅通过环境变量传入，禁止写入仓库文件。
 
 <details>
-<summary>Standard Test Inputs (Tests 1–4, click to expand)</summary>
+<summary>4 组标准评测输入（点击展开复制）</summary>
 
-**Test 1 — Baseline / Final Input (5p, Sanatorium, `pseudo_supernatural`, `medium`, `90-120 min`)**
+**Test 1：基准 / 最终提交输入（5人，疗养院，`pseudo_supernatural`，`medium`，`90-120 min`）**
 ```text
 theme_items: Duty Rota, Unknown Number, One Person Too Many
 number_of_players: 5
@@ -97,7 +97,7 @@ expected_playing_time: 90-120 min
 special_requirements: Every player must hold a hidden motive or personal secret; at least one character must have secretly swapped a night-shift slot around the time of the incident; endings must include opposing paths of exposing the truth versus covering up the secret.
 ```
 
-**Test 2 — Unseen Simulation (4p, Overnight Ferry, `realistic`, `hard`, `60-90 min`, no murder)**
+**Test 2：Unseen 泛化模拟（4人，浓雾夜航渡轮，`realistic`，`hard`，`60-90 min`，禁谋杀）**
 ```text
 theme_items: Duty Rota, Unknown Number, One Person Too Many
 number_of_players: 4
@@ -109,7 +109,7 @@ expected_playing_time: 60-90 min
 special_requirements: No graphic murder or bloodshed; the central incident must involve the theft of a critical confidential item or the deliberate disappearance/hiding of a key figure.
 ```
 
-**Test 3 — 6-Player Contrast Tone (6p, University Dorm, `realistic`, `medium`, `120-180 min`, dark comedy)**
+**Test 3：6 人反差基调压力测试（6人，停电高校宿舍，`realistic`，`medium`，`120-180 min`，黑色幽默）**
 ```text
 theme_items: Duty Rota, Unknown Number, One Person Too Many
 number_of_players: 6
@@ -121,7 +121,7 @@ expected_playing_time: 120-180 min
 special_requirements: Include one secret alliance hidden from the rest of the group; at least one character's deliberate lie and another character's reasonable misunderstanding must trigger a comedic chain reaction.
 ```
 
-**Test 4 — Rule-Bound Supernatural (5p, Arctic Station, `supernatural`, `hard`, `90-120 min`)**
+**Test 4：规则型超自然测试（5人，北极孤立气象站，`supernatural`，`hard`，`90-120 min`）**
 ```text
 theme_items: Duty Rota, Unknown Number, One Person Too Many
 number_of_players: 5
@@ -137,48 +137,48 @@ special_requirements: One anomalous physical or supernatural phenomenon is permi
 
 ---
 
-## 3. How to Evaluate Outputs
+## 3. 如何评测生成结果
 
-Score each generated game against the course **Section 11 B1–B6 rubric (30 marks total)** rather than relying solely on the model's Part 7 self-audit:
+评测时请直接按课程 **Section 11 的 B1–B6 评分标准（满分 30 分）** 做人工核对，不要仅依赖模型在 Part 7 的自检结论。
 
-| Criterion | Max | What to Verify |
+| 维度 | 满分 | 核对要点 |
 | :--- | :---: | :--- |
-| **B1. Theme Integration** | 5 | All 3 theme items present; at least 2 hold structural roles (mechanism, timeline, alibi, clues, solution). |
-| **B2. Constraint Satisfaction & Completeness** | 5 | Player count, setting, tone, difficulty, duration, `supernatural_mode`, and `special_requirements` met; Parts 1–7 complete (`finish_reason=stop`). |
-| **B3. Logical Consistency** | 7 | Single truth, monotonic timeline, compatible locations/relationships, intact knowledge boundaries, paired lies vs. accidental bugs, physical realism. |
-| **B4. Solvability & Fairness** | 5 | Central truth deducible strictly from player-visible clues; zero solution-only premises; zero culprit-only decisive clues; timeline-compatible red herrings. |
-| **B5. Playability & Engagement** | 5 | Zero filler players (each has an irreplaceable core-loop piece), >=3 suspects, conflicting objectives, mid-game reframing, mutually exclusive endings. |
-| **B6. Narrative Quality** | 3 | Clear, cohesive English prose; minimal repetition; foreshadowed twists; no placeholders. |
+| **B1. 主题融合** | 5 | 3 个主题词全部出现，且至少 2 个承担核心结构角色（机制、时间线、不在场证明、线索链或真相）。 |
+| **B2. 约束满足与完整度** | 5 | 人数、场景、基调、难度、时长、`supernatural_mode` 与 `special_requirements` 均落实；Part 1–7 完整且 `finish_reason=stop`。 |
+| **B3. 逻辑一致性** | 7 | 核对 Section 12 全部 15 项可观测项：唯一真相、时间线、地点、人物关系、知识边界、刻意谎言与意外矛盾区分、物理常识自洽。 |
+| **B4. 可解性与公平性** | 5 | 仅凭玩家可见线索即可推出唯一真相；无“仅真相可见”前提；无真凶独占的核心定罪线索；红鲱鱼与真实时间线兼容。 |
+| **B5. 可玩性与互动性** | 5 | 无凑数角色（全员均有核心推理贡献）、至少 3 名合理嫌疑人、冲突目标、中后期信息反转、互斥完备多结局。 |
+| **B6. 叙事质量** | 3 | 英文表达清晰连贯、无冗余重复、反转有前期伏笔、无占位符残留。 |
 
-### Key Manual Audit Checks
+### 人工复核 6 项重点
 
-1. **Completeness**: `finish_reason=stop`; all Part 1 tables (`1.0`–`1.8`), Host Guide `3.3.1`–`3.3.4`, `P1`–`PN` booklets, `C-01..` clues, Solution, and Part 7 present.
-2. **Causality & Timeline**: Every motive/trigger timestamp precedes its effect; Part 4 booklets and Part 5 clues match Part 1.3 Location Matrix and shift-swap directions.
-3. **Isolation & Physics**: No external calls after landline cutoff, no post-blackout mains devices without backup, no impossible instant DNA/coroner reports in isolated settings.
-4. **Knowledge Boundaries**: No forbidden keywords or unrevealed secrets leaked into Part 4 booklets, especially Section 7 (*Reasons to Interact*).
-5. **Solvability & Endings**: Every decisive clue in Part 6.3 is public, searchable, or held by a non-culprit; Vote A x Vote B truth table maps uniquely to mutually exclusive endings.
-6. **Generalization (Unseen Test)**: Changing setting, player count, tone, or `supernatural_mode` (keeping Theme Set 15) produces a genuinely distinct scenario.
+1. **完整性**：确认为 `stop` 正常结束，Part 1 全部表格（`1.0`–`1.8`）、Host Guide `3.3.1`–`3.3.4`、全部 `P1`–`PN` 角色本、全部 `C-01..` 线索卡、Part 6 与 Part 7 无缺失。
+2. **因果与时间线**：确认所有动机与触发事件严格早于案发时间；Part 4 角色本、Part 5 线索与 Part 1.3 位置矩阵及换班方向一致。
+3. **隔离与物理常识**：断联后无外线通话，断电后无未声明备用电源的市电设备，孤立场景中无凭空出现的 DNA、毒理或法医报告。
+4. **知识边界**：核查 Part 4 各角色本（特别是第 7 节 *Reasons to Interact*）是否泄露 Part 1.5 禁区词或他人未公开秘密。
+5. **可解性与结局互斥**：Part 6.3 证明链引用的关键线索均非真凶独占；Vote A 与 Vote B 的组合唯一映射到互斥结局。
+6. **Unseen 泛化检查**：保持 Theme Set 15 不变并改动人数、场景、基调或超自然模式，确认生成内容为全新独立故事，不与 Test 1 雷同。
 
 ---
 
-## 4. Benchmark Summary (`v1` -> `v4`)
+## 4. 当前基准成绩（`v1` -> `v4`）
 
-Full line-by-line audit logs are archived in [`project-notes/v3-v4-en-evaluation-report.md`](project-notes/v3-v4-en-evaluation-report.md).
+详细逐行分析见 [`project-notes/v3-v4-en-evaluation-report.md`](project-notes/v3-v4-en-evaluation-report.md)。
 
-| Test Case & Model | v1 (ZH) | v2 (ZH) | v3 (EN) | **v4 (EN Final)** | v4 Status / Tokens |
+| 测试用例与模型 | v1 (中文) | v2 (中文) | v3 (英文) | **v4 (英文定稿)** | v4 状态 / Tokens |
 | :--- | :---: | :---: | :---: | :---: | :--- |
-| **Test 1** (`qwen4-35b-a3b`, 5p Sanatorium) | 17.5 *(cut)* | 24.0 | 25.0 | **27.5 / 30** | `stop` / 13,648 |
-| **Test 1** (`qwen3.8-27b`, 5p Sanatorium) | 17.5 *(skip)* | 21.5 | 22.0 | **26.5 / 30** | `stop` / 10,900 |
-| **Test 1** (`deepseek-flash`, 5p Sanatorium) | — | — | 22.5 | **25.0 / 30** | `stop` / 13,769 |
-| **Test 2** (`qwen4-35b-a3b`, 4p Ferry / No-Murder) | 19.5 *(cut)* | 26.0 | 25.5 | **28.5 / 30** | `stop` / 12,983 |
-| **Test 3** (`qwen3.8-27b`, 6p Dorm / Dark Comedy) | 17.5 | 24.0 | 21.5 | **24.5 / 30** | `stop` / 10,267 |
-| **Test 4** (`qwen4-35b-a3b`, 5p Arctic / Supernatural) | — | — | 25.5 *(cut)* | **28.0 / 30** | `stop` / 15,162 |
-| **All 6 English Runs Average** | — | — | **23.7** | **26.7 / 30** | **6/6 `stop` (0% cut)** |
+| **Test 1**（`qwen4-35b-a3b`，5人疗养院） | 17.5 *(截断)* | 24.0 | 25.0 | **27.5 / 30** | `stop` / 13,648 |
+| **Test 1**（`qwen3.8-27b`，5人疗养院） | 17.5 *(跳表)* | 21.5 | 22.0 | **26.5 / 30** | `stop` / 10,900 |
+| **Test 1**（`deepseek-flash`，5人疗养院） | — | — | 22.5 | **25.0 / 30** | `stop` / 13,769 |
+| **Test 2**（`qwen4-35b-a3b`，4人渡轮/禁谋杀） | 19.5 *(截断)* | 26.0 | 25.5 | **28.5 / 30** | `stop` / 12,983 |
+| **Test 3**（`qwen3.8-27b`，6人宿舍/黑色幽默） | 17.5 | 24.0 | 21.5 | **24.5 / 30** | `stop` / 10,267 |
+| **Test 4**（`qwen4-35b-a3b`，5人极夜/超自然） | — | — | 25.5 *(截断)* | **28.0 / 30** | `stop` / 15,162 |
+| **英文 6 路总均值** | — | — | **23.7** | **26.7 / 30** | **6/6 `stop`（0% 截断）** |
 
 ---
 
-## 5. Team Compliance Rules
+## 5. 协作与合规红线
 
-- **Do not manually rewrite `final-generated-game.md`**: Any content change requires editing `jubensha-skill/`, regenerating from scratch, and updating both Submission 2 and Submission 3 together (50% regeneration audit; manual edits result in 0/30 for Component B).
-- **Keep `jubensha-skill/` strictly plain text**: Never add scripts, tools, `README.md`, or Theme Set 15 story material inside `jubensha-skill/` (prohibited features result in 0/35 for Component A; hard-coded stories result in 0/30 for Component C).
-- **Never commit API keys**: Always pass keys via environment variables during local testing.
+- **禁止手工改写 `final-generated-game.md` 正文**：助教会对 50% 提交做随机重生成核查，手工改写正文会导致 Component B 计 0/30。如需改进，必须修改 `jubensha-skill/` 后重新生成，并同步更新交付物 2 和交付物 3。
+- **保持 `jubensha-skill/` 纯净**：目录内严禁加入脚本、工具配置、`README.md` 或任何 Theme Set 15 的预写剧情（违规将导致 Component A 计 0/35 或 Component C 计 0/30）。
+- **禁止提交 API Key**：本地测试仅通过环境变量传入密钥。
