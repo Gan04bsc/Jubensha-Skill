@@ -1,0 +1,18 @@
+# Course assignment brief (local reference only, not pushed)
+Jubensha.pdf
+Jubensha.md
+
+# Superseded Chinese prototype (evaluation records preserved in project-notes/)
+jubensha-skill-zh/
+
+# Secrets & environment files
+.env
+.env.*
+*.key
+*.pem
+
+# OS & Python artifacts
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
