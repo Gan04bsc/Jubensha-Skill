@@ -1,0 +1,29 @@
+{
+  "version": "v5-en",
+  "model_requested": "qwen4-35b-a3b",
+  "case": 1,
+  "temperature": 0.7,
+  "enable_thinking": false,
+  "max_tokens": 16000,
+  "stream": true,
+  "system_sha256": "83e4dd8c405b02f924065dd746959c20e0c6e398e6e90d0f5abf6ceba785cf02",
+  "input_sha256": "f1a0e29464c4bde36da8856326b6bd9ef17040e5a70908bf8b3edfd097a51445",
+  "utc": "2026-12-25T15:42:18+00:00",
+  "status": 200,
+  "model_returned": "qwen4-35b-a3b",
+  "finish_reason": "length",
+  "usage": {
+    "prompt_tokens": 5268,
+    "total_tokens": 21268,
+    "completion_tokens": 16000,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "text_tokens": 5268
+    },
+    "completion_tokens_details": {}
+  },
+  "done": true,
+  "elapsed_s": 115.69,
+  "output_sha256": "7a9198935d7a145793d3ad85712c9a16a0b0722d0f8ef5e6fe63e4d4c8c18683",
+  "characters": 61525
+}

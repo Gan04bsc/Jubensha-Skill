@@ -1,0 +1,9 @@
+# Preserve the exact bytes of the Skill, submission and raw evaluation records.
+jubensha-skill/** -text
+submission/Submission_2_Skill/** -text
+submission/Submission_3_Final_Input_and_Game/** -text
+project-notes/v5/** -text
+Group39_Submit/*.pdf binary
+Group39_Submit/*.zip binary
+README.md text eol=lf
+submission/Submission_1_Group_Report.md text eol=lf

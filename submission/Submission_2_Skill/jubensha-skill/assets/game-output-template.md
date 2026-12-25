@@ -1,178 +1,54 @@
-# Complete Playable Game Package Output Template
+# Playable material
 
-> *(Instruction for generator—do NOT copy template instructions, blockquotes, or parenthetical word-count hints into your generated game. Output Parts 1 through 7 in strict sequential order, targeting **4,500–6,800 total words** of crisp, non-repetitive, clean English.)*
+Use the following headings after the blueprint. Replace all instructions with finished content. Keep the audience labels. Use ordinary English and short paragraphs, with distinct voices and concrete sensory details. Prioritise playable text over commentary.
 
----
+## Part 2. Game overview (public)
 
-# [Game Title]
+Give title, number of players plus independent DM, duration, difficulty, tone, setting, background, initiating incident and the question players face. List the public cast by ID, full name and role. Introduce all three themes naturally. Reveal only shared information. Avoid introducing an anomaly that lacks an explanation.
 
-## Part 1: DM Canonical Story Blueprint & Pre-Writing Gate [DM ONLY]
+## Part 3. Host guide (DM only)
 
-*(Output Sections 1.0 through 1.8 from `assets/canon-blueprint-template.md` in full. Never omit any table.)*
+### 3.1 Opening
 
----
+Say what to prepare, what to share and what to conceal. Check Part 7.3 before distribution. Supply an atmospheric opening to read aloud. Tell players the permitted forms of deception and negotiation and how to submit any scored actions. The DM must be able to run the game from the text alone.
 
-## Part 2: Game Overview
+### 3.2 Timed rounds
 
-*(200–300 words. Distill strictly from Part 1. Verify exact headcount arithmetic matches Part 1.0 and zero unrecorded NPCs or unexplained anomalies appear.)*
+Give a schedule with opening, every investigation round and final phase, with a sum. For each round specify minutes, clue IDs, access and fallback deadlines, a task and a neutral prompt if stalled. Mark the reversal for the DM. Include real handling of an early solution, concealment, a failed search and a player choice affecting discussion. Preserve every guaranteed release.
 
-- **Title**: `[Game Title]`
-- **Players**: `[N]` players + 1 independent DM (non-player)
-- **Estimated Playing Time & Difficulty**: `[expected_playing_time]` | Difficulty: `[difficulty]`
-- **Setting, Tone & Worldview**: `[setting]` | `[tone]` | Mode: `[supernatural_mode]`
-- **Public Premise**: `[75–110 words establishing the shared starting world, matching Part 1.0 & 1.2]`
-- **Central Incident**: `[60–90 words framing the crisis and mystery hook]`
-- **Public Cast List**:
-  1. **P1 `[Full Name]`** (`[Public Role]`) — `[1-sentence public impression]`
-  *(List all N players matching Part 1.4 exactly)*
-- **Integrated Theme Items**: `[Theme Item 1]` / `[Theme Item 2]` / `[Theme Item 3]`
+### 3.3 Resolution
 
----
+- **3.3.1 Ballots.** Give the players a closing exchange and the exact neutral questions, options and timing. Give the DM the answer and both thresholds. Close the action log, collect both ballots, resolve ties and lock the outcome. State when to explain Part 6.
+- **3.3.2 Endings.** Give each trigger and a distinct short epilogue ready to read aloud. Include both possible responses to the action in Ending C. Separate public consequences from the group's out-of-character debrief.
+- **3.3.3 Objective table.** One row per player. Give the exact primary and secondary pass conditions and which recorded facts settle each. Use the same tests as the booklets.
+- **3.3.4 Winners.** State the full, partial, neither, shared and no-winner rules. Give one feasible scoring example.
 
-## Part 3: Host Guide [DM ONLY]
+## Part 4. Character booklets (private)
 
-*(600–850 words total.)*
+Produce one independently usable booklet per player, headed with player ID, full name and public role. Address the player as “you”. Aim for 180–270 words each. Give seven short labelled sections:
 
-### 3.1 Starting Situation & Opening Read-Aloud
-- **DM Opening Read-Aloud**: `[110–150 words of atmospheric narration. Every headcount detail, anomaly, or power/comms condition MUST obey Part 1.0 and be resolved in Part 6.4.]`
-- **Starting Distribution**: Hand each player their private Character Booklet (`P1`–`PN`, strictly private) and reveal initial public clues by ID (e.g., `C-01`).
+1. Identity, background and a cue for how to speak.
+2. A specific relationship or attitude towards each other player.
+3. What you experienced, with exact times, places and your distinctive observation.
+4. Your secret and why disclosure costs you something.
+5. What you may conceal or claim, and what you merely believe. Separate these from facts.
+6. Two exact goals with deadlines and observable tests, phrased without giving away the solution.
+7. Two specific questions, offers or challenges to named players, based only on what you already know.
 
-### 3.2 Round-by-Round Schedule & Clue ID Release Plan
-*(Cite Clue IDs ONLY—NEVER reprint full clue prose here. Expand 2, 3, or 4 investigation rounds per `expected_playing_time`, plus Final Accusation Round.)*
-- **Round 1: `[Stage Title]` (`[Suggested Minutes]`)**
-  - **Clues Released (IDs & Access Only)**: `C-01`, `C-02`... *(full text in Part 5)*
-  - **DM Goals & Stall-Prevention Prompts**: `[2 crisp sentences guiding discussion]`
-- **Round 2: `[Stage Title]` (`[Suggested Minutes]`)**
-  - **Clues Released & Mid-Game Reframing Hook**: `C-04`... *(note which ID reframes Round 1 assumptions)*
-  - **DM Handling of Key Player Actions**: `[How DM handles private talks, concealment, or sharp deductions]`
-- *(Include Round 3 / Round 4 as required by `expected_playing_time`)*
-- **Special Tabletop Rules**: `[e.g., private-chat time/token limit, anonymous note passing, clue sharing, tie-break rule]`
+## Part 5. Evidence cards (DM administers)
 
-### 3.3 Final Accusation, Key Decision & 3-Step Resolution Protocol
-*(All four sub-blocks 3.3.1–3.3.4 are MANDATORY.)*
+Give one card per register row in numerical order. Use three separate lines under each card ID and name:
 
-#### 3.3.1 Final Accusation & Key Decision Procedure
-`[Timed closing statements and cross-examination → simultaneous secret ballot for Vote A (accuse central culprit/cause) and Vote B (Option A vs. Option B) → execute Steps 1–3 below → read Part 6 Final Solution aloud.]`
+- **Release** — round, first recipient or search trigger, public fallback.
+- **Face** — the exact text or physical observation players receive. Supply complete data needed for the inference, including provenance and operational rules where relevant.
+- **DM only** — reliability, origin, deductive role and any misleading interpretation or correction.
 
-#### 3.3.2 Step 1 — Unique Story Ending Determination
-- **Ending A: `[Title]`** — *Trigger*: `Vote A = Correct AND Vote B = Option A` → `[50–75 word ending narration]`
-- **Ending B: `[Title]`** — *Trigger*: `Vote A = Correct AND Vote B = Option B` → `[50–75 word ending narration]`
-- **Ending C: `[Title]`** — *Trigger*: `Vote A = Incorrect/Tie (regardless of Vote B)` → `[50–75 word ending narration]`
+Only the Face is read or handed out. Do not put a solution in a card heading. Make observations concrete enough to compare across cards.
 
-#### 3.3.3 Step 2 — Individual Objective Verification Table
+## Part 6. Solution (DM only until debrief)
 
-| Character | Primary Objective & Pass Criterion | Secondary Objective & Pass Criterion |
-| :--- | :--- | :--- |
-| **P1 `[Full Name]`** | `[Primary objective → clear pass condition]` | `[Secondary objective → clear pass condition]` |
-| ... | ... | ... |
+Give the single answer, motive, method and timed sequence. Then present a numbered proof with card IDs: for each step say precisely what players can observe, what it proves and how alternatives fail. Account for every major card. Separate corroborating testimony from necessary facts. Include a table pairing each opening anomaly and red herring with its true cause, timing and evidence. Close by explaining how all three themes work together.
 
-#### 3.3.4 Step 3 — Winner Determination Rules
-- **Full Victory**: `[Objective rule supporting single winner or multiple co-winners]`
-- **Partial / Conditional Victory**: `[Objective rule for partial or ending-dependent winners]`
-- **No Clear Winner Condition**: `[Exact condition under which no player achieves victory]`
+## Part 7. Verification (DM only)
 
----
-
-## Part 4: Character Booklets
-
-*(240–330 words per booklet. Before writing `Pi`, verify exact timestamps from Part 1.3, exact swap/agreement directions from Part 1.2, zero Part 1.5 Forbidden Keywords, zero impossible post-blackout phone calls, and zero premature secrets in Section 7 Interaction Hooks!)*
-
-### Character Booklet P1: `[Full Name]` (`[Public Role]`)
-1. **Who You Are**: `[40–60 words of public identity, background, and demeanor]`
-2. **How You View the Others**: `[One sharp sentence per other player (N-1 entries) reflecting relationships without leaking forbidden secrets or contradicting Section 3]`
-3. **Your Timeline & Known Information**: `[Exact timestamps copied from Part 1.3 Location Matrix, including your irreplaceable core-loop sighting or factual piece]`
-4. **Your Secret**: `[35–55 words detailing your core hidden secret]`
-5. **Deception, Omissions & Subjective Impressions**:
-   - **What You Must Hide / Deliberate Lie**: `[Matches Part 1.5 exactly; if none, state "No deliberate lie—only selective omission of your secret."]`
-   - **Your Subjective Impression / Reasonable Misunderstanding**: `[Matches Part 1.5 exactly; never prematurely reveal hidden truths]`
-6. **Your Personal Objectives**: **Primary**: `[...]` | **Secondary**: `[...]`
-7. **Reasons to Interact & Investigation Hooks**: `[2–3 concrete reasons to question, confront, or ally with specific named players based STRICTLY on what YOU already know at game start—NEVER reference another player's secret phone call, an undisclosed name, or an unrevealed Round 2–3 clue]`
-
-*(Output complete Character Booklets for `P2` through `PN` in identical 7-point format.)*
-
----
-
-## Part 5: Clues and Evidence
-
-*(55–85 words per clue. Output every clue from Part 1.6 sequentially. Verify all timestamps, signature counts, sizes, badge/phone numbers, and access permissions match Part 1.0/1.3/6, and use strictly on-site observable evidence—no impossible instant DNA or coroner lab reports!)*
-
-### Clue `C-01`: `[Clue Name]`
-- **Clue Content**: `[Exact player-facing observable physical description or document text]`
-- **Availability & Access**: `[Round X | Public / Search Location X / Held by non-culprit Pi]`
-- **Deductive Function (DM Note)**: `[What inference or alibi check this clue supports]`
-- **Reliability Status**: `[Reliable / Incomplete / Misleading / Deliberately Forged]` — `[Brief origin note; if a red herring, explain compatibility with the true timeline]`
-
-*(Output all remaining clue cards in full.)*
-
----
-
-## Part 6: Final Solution [DM ONLY]
-
-*(450–650 words total.)*
-
-1. **Central Truth & Responsible Party**: `[Crisp reveal matching Part 1.1 100%, verifying strict cause→effect chronology and subject–object accuracy]`
-2. **Motive, Mechanism & Causal Sequence**: `[Concise step-by-step breakdown strictly obeying Part 1.0 isolation, comms, and energy/physics rules]`
-3. **Step-by-Step Deductive Proof Chain**:
-   - Number each deductive step (`Step 1`, `Step 2`, ...), explicitly citing player-accessible clue IDs (`C-XX`) and character facts (`Pi Booklet`) to prove the central truth is 100% fairly deducible with zero solution-only premises.
-4. **Opening Anomaly & Red-Herring 1-to-1 Resolution Table**:
-
-| Opening Anomaly (Parts 2–3) or Red Herring (`C-XX`) | Real Cause (Compliant with `supernatural_mode`) | True-Timeline Compatibility |
-| :--- | :--- | :--- |
-| `[Anomaly 1 / Red Herring C-XX]` | `[Complete mundane or rule-bound explanation]` | `[Compatibility check]` |
-| ... | ... | ... |
-
-5. **Structural Theme Closure**: `[3 sentences showing how all three theme_items interlock into one unified mystery]`
-
----
-
-## Part 7: Adversarial 4-Step Audit, 15-Item Checklist & Repair [DM ONLY]
-
-### 7.1 Adversarial 4-Step Mechanical Scans
-
-#### Scan A: Forbidden-Keyword Hygiene & Interaction-Hook Leakage Table
-
-| Character | Part 1.5 Forbidden Keywords (Verified Non-Self?) | Part 4 Full Booklet & Section-7 Hook Scan | Verdict |
-| :--- | :--- | :--- | :---: |
-| **P1** | `[Exact forbidden keywords + non-self check]` | `[Concrete check of Sections 1–7, explicitly checking Section 7]` | PASS/FAIL |
-| ... | ... | ... | ... |
-
-#### Scan B: Cross-Document Timeline, Causality, Swap-Direction & Attribute Lock
-
-| Scope Checked | Quoted Evidence from Parts 1–6 | Verification Result | Verdict |
-| :--- | :--- | :--- | :---: |
-| **Monotonic Causality** | `[Trigger timestamp → Action timestamp checks]` | `[Every cause strictly precedes effect?]` | PASS/FAIL |
-| **Booklets vs. 1.3 Matrix & Two-Party Agreements** | `[Key timestamps, NPC status & swap slot directions]` | `[Exact match across all booklets & clues?]` | PASS/FAIL |
-| **Part 5 Clues & Part 6 vs. 1.3 & Physical Attributes** | `[Key clue timestamps, counts, access rules & culprit match]` | `[Zero self-exclusion or arithmetic contradiction?]` | PASS/FAIL |
-| **Entity Names & Subject–Object Lock** | `[Culprit/victim phrasing & P1–PN names across 1.1, 3.3, 4, 5, 6]` | `[Exact match everywhere?]` | PASS/FAIL |
-
-#### Scan C: Opening-Anomaly Payoff, Evidence Accessibility & Infrastructure Reality Check
-- **Opening Anomalies Resolved**: `[List every anomaly from Parts 2 & 3.1 and confirm 1-to-1 coverage in Part 6.4]` → `PASS/FAIL`
-- **Decisive Evidence Accessibility**: `[List decisive clues from Part 6.3 and their Part 5 access; confirm ZERO culprit-private only]` → `PASS/FAIL`
-- **Headcount Arithmetic, Dead-Comms & On-Site Forensics Check**: `[Verify living+deceased+missing=Total; zero off-site intercom voices; zero post-cutoff phone calls; zero impossible instant DNA/coroner reports]` → `PASS/FAIL`
-
-#### Scan D: Ending Boolean Exclusivity, Tone Fidelity & Host Guide 3.3 Completeness
-- **Vote A × Vote B Boolean Mapping**: `[List all 4 combinations; confirm Ending C uses "Incorrect/Tie (regardless of Vote B)" with zero overlap]` → `PASS/FAIL`
-- **Host Guide 3.3 & Tone/Cleanliness Check**: `[Confirm 3.3.1–3.3.4 all present, tone faithful to input, and zero placeholders/template notes echoed]` → `PASS/FAIL`
-
-### 7.2 15-Item Observable Consistency Checklist (`CHK-01`–`CHK-15`)
-
-| ID | Check Item | Status | Concrete Evidence (Cite IDs / Timestamps / Characters) |
-| :---: | :--- | :---: | :--- |
-| CHK-01 | Single central truth, headcount arithmetic & entity names locked | PASS/FAIL | `[Evidence]` |
-| CHK-02 | Incident timing consistent & strict monotonic causality holds | PASS/FAIL | `[Evidence]` |
-| CHK-03 | Method, dead-comms/energy physics & on-site observability hold | PASS/FAIL | `[Evidence]` |
-| CHK-04 | Character locations, travel & NPC statuses compatible | PASS/FAIL | `[Evidence]` |
-| CHK-05 | Character relationships, identities & access rules consistent | PASS/FAIL | `[Evidence]` |
-| CHK-06 | Forbidden-keyword hygiene & Section-7 hook boundaries intact | PASS/FAIL | `[Evidence]` |
-| CHK-07 | Deliberate lies & misunderstandings paired cleanly | PASS/FAIL | `[Evidence]` |
-| CHK-08 | Essential evidence accessible (zero culprit-only decisive clues) | PASS/FAIL | `[Evidence]` |
-| CHK-09 | Solution explains all major clues & opening anomalies | PASS/FAIL | `[Evidence]` |
-| CHK-10 | Proof chain has zero solution-only premises | PASS/FAIL | `[Evidence]` |
-| CHK-11 | All red herrings compatible with true timeline | PASS/FAIL | `[Evidence]` |
-| CHK-12 | Cross-booklet & two-party swap/agreement details match | PASS/FAIL | `[Evidence]` |
-| CHK-13 | Booklets, Host Guide 3.3 & mutually exclusive endings align | PASS/FAIL | `[Evidence]` |
-| CHK-14 | Booklets, clue attributes & solution align; zero filler roles | PASS/FAIL | `[Evidence]` |
-| CHK-15 | All 3 themes structurally integrated; tone faithful; clean English | PASS/FAIL | `[Evidence]` |
-
-### 7.3 Authoritative SSOT Repair Patch (Stage 7)
-*(If all scans in 7.1 and all 15 checks in 7.2 genuinely pass, state: `"All four mechanical scans and all 15 consistency checks passed with zero contradictions; no revision patch required."` If ANY item is `FAIL`, output `Authoritative Revision Patch (Final Effective Override)` per `references/consistency-checklist.md` Section 3.2 with complete drop-in replacement text and re-verification confirmation.)*
+Provide 7.1 scans A–D, 7.2 the fifteen-row check table and 7.3 the repair record from the consistency checklist. Keep precise evidence and omit repeated plot summaries.

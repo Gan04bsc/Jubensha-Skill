@@ -1,0 +1,177 @@
+{
+  "course": "JC4003",
+  "group": 39,
+  "revision": "v5",
+  "skill_files_in_order_sha256": {
+    "SKILL.md": "72d9530923b04d63f7277785b6476fa466bf30c4130fed0ceecdae2fc32114b5",
+    "references/game-design-guidelines.md": "89b884a773a7148bbce0c31dc481e65021788673e76614d521a99ec6568093be",
+    "references/consistency-checklist.md": "aec85675c251bb69ec1ece6ef9eabe1b3b2f330ea3526c5cc1ed674c336f9735",
+    "assets/canon-blueprint-template.md": "bff23ba088eb97c1edbf6696689042dc3d6f4f1fa95ecb5a0270281505544e35",
+    "assets/game-output-template.md": "a0f374bd78013aa6239c1f2ece6066bb711ed6b678e9c556983081dc70f4cd17"
+  },
+  "T1_provenance": "Independent Codex LLM run in fresh context, English v5 Skill plus unchanged original T1 fields. No story edits after generation. Saved Markdown compared byte for byte with game archive.",
+  "tests": {
+    "T1": {
+      "title": "The Sixth Bed Answers",
+      "input": {
+        "theme_items": "Duty Rota, Unknown Number, One Person Too Many",
+        "number_of_players": "5",
+        "setting": "The night-shift ward of a remote, snowed-in mountain valley sanatorium completely cut off from the outside world by a blizzard",
+        "tone": "Oppressive, eerie psychological horror and suspense with late-night rules-horror atmosphere and rigorous deduction",
+        "difficulty": "medium",
+        "supernatural_mode": "pseudo_supernatural",
+        "expected_playing_time": "90-120 min",
+        "special_requirements": "Every player must hold a hidden motive or personal secret; at least one character must have secretly swapped a night-shift slot around the time of the incident; endings must include opposing paths of exposing the truth versus covering up the secret."
+      },
+      "input_sha256": "21578b8d0fe7767ca7582653522873a7b0dc0d90c6d26284bb2164c70c00d413",
+      "game_sha256": "eda1240dc3964ef66b1163cf125fb34b9fd5db26b59c9fc9059fad1d1c905382",
+      "bytes": 34816,
+      "parts": 7,
+      "booklets": 5,
+      "cards": 10,
+      "distinct_checks": 15
+    },
+    "T2": {
+      "title": "The Fifth Fare",
+      "input": {
+        "theme_items": "Duty Rota, Unknown Number, One Person Too Many",
+        "number_of_players": "4",
+        "setting": "The crew and duty deck of an overnight cross-sea ferry stalled in dense fog and unable to dock",
+        "tone": "Cold, restrained, hard-boiled realistic noir suspense",
+        "difficulty": "hard",
+        "supernatural_mode": "realistic",
+        "expected_playing_time": "60-90 min",
+        "special_requirements": "No graphic murder or bloodshed; the central incident must involve the theft of a critical confidential item or the deliberate disappearance/hiding of a key figure."
+      },
+      "input_sha256": "1f9f0edde09902a6f0ff72aadf4d17d678e70a226fd3ec16e9958f2818b3e2d3",
+      "game_sha256": "654497ec954620df26a9466f824d281055a3254c7ff4707e99aab0e5c922c294",
+      "bytes": 27926,
+      "parts": 7,
+      "booklets": 4,
+      "cards": 8,
+      "distinct_checks": 15
+    },
+    "T3": {
+      "title": "Six Present, One Washable",
+      "input": {
+        "theme_items": "Duty Rota, Unknown Number, One Person Too Many",
+        "number_of_players": "6",
+        "setting": "A university finals-week study hall and dormitory management building locked down during a late-night power outage",
+        "tone": "Absurd, brisk dark-comedy mystery packed with escalating misunderstandings and twists",
+        "difficulty": "medium",
+        "supernatural_mode": "realistic",
+        "expected_playing_time": "120-180 min",
+        "special_requirements": "Include one secret alliance hidden from the rest of the group; at least one character's deliberate lie and another character's reasonable misunderstanding must trigger a comedic chain reaction."
+      },
+      "input_sha256": "ea51c7fbd6cddeec44021ea37c3dccfd39a00411c1e8ee3c13440b209bec6734",
+      "game_sha256": "cf3dfb940c6c8032c71d4f60b7f986a3b879e282f67d8819dc4e644a6c11a4bc",
+      "bytes": 36724,
+      "parts": 7,
+      "booklets": 6,
+      "cards": 12,
+      "distinct_checks": 15
+    }
+  },
+  "historical_runs_file_finish_tokens": [
+    [
+      "v1-test1-qwen3.8-27b.md",
+      "stop",
+      12115
+    ],
+    [
+      "v1-test1-qwen4-35b-a3b.md",
+      "length",
+      16000
+    ],
+    [
+      "v1-test2-qwen4-35b-a3b.md",
+      "length",
+      16000
+    ],
+    [
+      "v1-test3-qwen3.8-27b.md",
+      "stop",
+      14423
+    ],
+    [
+      "v2-test1-qwen3.8-27b.md",
+      "stop",
+      9950
+    ],
+    [
+      "v2-test1-qwen4-35b-a3b.md",
+      "stop",
+      12987
+    ],
+    [
+      "v2-test2-qwen4-35b-a3b.md",
+      "stop",
+      11663
+    ],
+    [
+      "v2-test3-qwen3.8-27b.md",
+      "stop",
+      11315
+    ],
+    [
+      "v3-en-test1-deepseek-flash.md",
+      "stop",
+      10381
+    ],
+    [
+      "v3-en-test1-qwen3.8-27b.md",
+      "stop",
+      9997
+    ],
+    [
+      "v3-en-test1-qwen4-35b-a3b.md",
+      "stop",
+      14743
+    ],
+    [
+      "v3-en-test2-qwen4-35b-a3b.md",
+      "stop",
+      12783
+    ],
+    [
+      "v3-en-test3-qwen3.8-27b.md",
+      "stop",
+      12326
+    ],
+    [
+      "v3-en-test4-qwen4-35b-a3b.md",
+      "length",
+      16000
+    ],
+    [
+      "v4-en-test1-deepseek-flash.md",
+      "stop",
+      13769
+    ],
+    [
+      "v4-en-test1-qwen3.8-27b.md",
+      "stop",
+      10900
+    ],
+    [
+      "v4-en-test1-qwen4-35b-a3b.md",
+      "stop",
+      13648
+    ],
+    [
+      "v4-en-test2-qwen4-35b-a3b.md",
+      "stop",
+      12983
+    ],
+    [
+      "v4-en-test3-qwen3.8-27b.md",
+      "stop",
+      10267
+    ],
+    [
+      "v4-en-test4-qwen4-35b-a3b.md",
+      "stop",
+      15162
+    ]
+  ]
+}
